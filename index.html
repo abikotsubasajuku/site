@@ -396,6 +396,61 @@
       font-size: 14px;
     }
 
+
+    .hero-image-wrap {
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+      background: white;
+    }
+
+    .hero-image {
+      width: 100%;
+      display: block;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+
+    .image-card {
+      padding: 0;
+      overflow: hidden;
+    }
+
+    .image-card img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .image-card .card-body {
+      padding: 24px;
+    }
+
+    .line-qr-box {
+      margin: 28px auto 0;
+      background: white;
+      color: var(--text);
+      border-radius: 24px;
+      padding: 22px;
+      max-width: 360px;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.12);
+    }
+
+    .line-qr-box img {
+      width: 220px;
+      max-width: 100%;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 12px;
+    }
+
+    .line-qr-box p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+
     @media (max-width: 820px) {
       .nav {
         display: none;
@@ -448,25 +503,8 @@
             <a class="btn btn-secondary" href="#flow">無料体験の流れを見る</a>
           </div>
         </div>
-
-        <div class="hero-card">
-          <p class="mini-title">学習サポート例</p>
-          <h3>生徒ごとに弱点を見える化</h3>
-          <div class="analysis-row">
-            <span>小テスト</span>
-            <strong>90点</strong>
-          </div>
-          <div class="analysis-row">
-            <span>苦手傾向</span>
-            <strong>符号ミス</strong>
-          </div>
-          <div class="analysis-row">
-            <span>次回課題</span>
-            <strong>類題5問</strong>
-          </div>
-          <p class="note">
-            基本は問題演習し、分からなかった問題をZoomで個別に解説します。AIは弱点分析や課題作成の補助として活用します。
-          </p>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="./images/hero-study.png" alt="問題演習とオンライン個別指導で学習する中学生のイメージ">
         </div>
       </div>
     </section>
@@ -509,6 +547,24 @@
         <div class="cards">
           <div class="card">
             <div class="icon">✏️</div>
+            <h3>① 問題演習で理解を確認</h3>
+            <p>数学・英語の問題演習を通して、できるところ・つまずいているところを確認します。</p>
+          </div>
+          <div class="card image-card">
+            <img src="./images/online-lesson.png" alt="Zoomで数学と英語のオンライン個別指導を受けるイメージ">
+            <div class="card-body">
+              <h3>② 分からない問題は質問対応</h3>
+              <p>演習で分からなかった問題は、質問対応またはZoomでのオンライン個別指導で解説します。</p>
+            </div>
+          </div>
+          <div class="card image-card">
+            <img src="./images/in-person-support.png" alt="柏〜我孫子エリアで対面1対1個別指導を受けるイメージ">
+            <div class="card-body">
+              <h3>③ 対面希望にも対応</h3>
+              <p>対面をご希望の場合は、柏〜我孫子エリアで要相談となります。公民館・レンタルオフィス・貸し会議室などを利用して対応します。</p>
+            </div>
+          </div>
+        </div>
             <h3>① 問題演習で理解を確認</h3>
             <p>数学・英語の問題演習を通して、できるところ・つまずいているところを確認します。</p>
           </div>
@@ -702,7 +758,7 @@
         <div class="line-qr-box">
           <strong>公式LINEはこちら</strong>
           <p>スマートフォンでQRコードを読み取るか、ボタンからお問い合わせください。</p>
-          <img src="images/official-line-qr.png" alt="我孫子つばさ塾 公式LINE QRコード">
+          <img src="./images/official-line-qr.png" alt="我孫子つばさ塾 公式LINE QRコード">
         </div>
 
       </div>
